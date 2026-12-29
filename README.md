@@ -111,11 +111,11 @@ MORE
 **Medium** · updated daily
 
 <!-- MEDIUM-POST-LIST:START -->
+- [You Set a Spending Cap. The Bill Kept Going.](https://medium.com/@sylvesterranjithfrancis/you-set-a-spending-cap-the-bill-kept-going-74c3ffb9e4a9?source=rss-b2e231d8e9db------2)
 - [Nothing Was Merged. The Secrets Left Anyway.](https://medium.com/@sylvesterranjithfrancis/nothing-was-merged-the-secrets-left-anyway-f9464828f9ca?source=rss-b2e231d8e9db------2)
 - [It Is Just a Model File. Your Server Ran It Anyway.](https://medium.com/@sylvesterranjithfrancis/it-is-just-a-model-file-your-server-ran-it-anyway-825897af5328?source=rss-b2e231d8e9db------2)
 - [Your Practice Cloud Will Break. Build the Undo Button First.](https://medium.com/@sylvesterranjithfrancis/your-practice-cloud-will-break-build-the-undo-button-first-0b133fd526d8?source=rss-b2e231d8e9db------2)
 - [Go and Rust Will Not Save Your Agent Loop. The Boundary Will.](https://medium.com/@sylvesterranjithfrancis/go-and-rust-will-not-save-your-agent-loop-the-boundary-will-3f041b8f62ce?source=rss-b2e231d8e9db------2)
-- [Reasoning models have a stopping problem](https://medium.com/@sylvesterranjithfrancis/reasoning-models-have-a-stopping-problem-02cf0e4495b0?source=rss-b2e231d8e9db------2)
 <!-- MEDIUM-POST-LIST:END -->
 
 **Substack** · updated daily
